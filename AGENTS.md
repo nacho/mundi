@@ -82,7 +82,7 @@ build.rs                    # Config generation + GResource compilation
 ## CI & Config from Files
 <!-- metadata: scope=ci-config -->
 
-**CI** (`.github/workflows/ci.yml`): On push/PR to `main` — `cargo fmt --check` → `cargo clippy -D warnings` → `cargo build` → `cargo test` → `meson setup + compile`.
+**CI** (`.github/workflows/ci.yml`): On push/PR to `main` — `cargo fmt --check` → `meson format --check-diff` → `cargo clippy -D warnings` → `cargo build` → `cargo test` → `meson setup + compile`.
 
 **Build-time config**: `build.rs` generates `config.rs` from `src/config.rs.in` via `@VAR@` substitution (env vars from Meson, or hardcoded defaults for Cargo dev builds).
 
