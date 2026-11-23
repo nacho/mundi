@@ -106,6 +106,8 @@ For deeper information, see `.agents/summary/index.md` which indexes:
 - Run `cargo clippy` to check for warnings
 - Development: `glib-compile-schemas data/ && GSETTINGS_SCHEMA_DIR=data cargo run`
 - Production: `meson setup builddir && meson compile -C builddir`
+- Format the Meson files with `meson format -i -c meson.format meson.build po/meson.build data/meson.build`
+  (2 spaces, one argument per line)
 
 ### Release Process
 1. Update version in `Cargo.toml`, `meson.build`, and `snap/snapcraft.yaml`
