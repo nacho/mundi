@@ -518,6 +518,18 @@ static US_EXERCISES: &[MapExercise] = &[MapExercise {
     alternates: &[],
 }];
 
+static BRAZIL_EXERCISES: &[MapExercise] = &[MapExercise {
+    id: "states",
+    country_id: "brazil",
+    title_msgid: NC_("Brazil", "States"),
+    title_context: Some("Brazil"),
+    svg_resource: "/io/github/nacho/mundi/maps/brazil/states.svg",
+    regions: crate::region_names::BRAZIL_STATES,
+    group: None,
+    kind: ExerciseKind::Standard,
+    alternates: &[],
+}];
+
 pub fn countries() -> &'static [Country] {
     static COUNTRIES: &[Country] = &[
         Country {
@@ -574,6 +586,11 @@ pub fn countries() -> &'static [Country] {
             id: "united_states",
             name_msgid: N_("United States"),
             exercises: US_EXERCISES,
+        },
+        Country {
+            id: "brazil",
+            name_msgid: N_("Brazil"),
+            exercises: BRAZIL_EXERCISES,
         },
     ];
     COUNTRIES
@@ -660,6 +677,35 @@ mod tests {
             ex.regions.len(),
             16,
             "Germany should have 16 state capitals"
+        );
+    }
+
+    #[test]
+    fn brazil_states_registered() {
+        let ex = exercise("brazil", "states");
+        assert!(ex.kind == ExerciseKind::Standard);
+        assert_eq!(ex.regions.len(), 27, "Brazil should have 26 states + DF");
+    }
+
+    #[test]
+    fn brazil_states_names_unique() {
+        let mut names: Vec<&str> = crate::region_names::BRAZIL_STATES
+            .iter()
+            .map(|(svg_id, _)| *svg_id)
+            .collect();
+        names.sort_unstable();
+        let count = names.len();
+        names.dedup();
+        assert_eq!(names.len(), count, "duplicate state svg_id found");
+    }
+
+    #[test]
+    fn brazil_states_svg_ids_present() {
+        let ex = exercise("brazil", "states");
+        let svg = read_svg(ex.svg_resource);
+        assert_ids_present(
+            &svg,
+            ex.regions.iter().map(|(svg_id, _)| svg_id.to_string()),
         );
     }
 

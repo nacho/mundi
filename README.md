@@ -18,6 +18,7 @@ A geography learning application for GNOME. Test your knowledge of world regions
 - **Spain** — Autonomous Communities, Capitals of Autonomous Communities, Provinces, Rivers, Lakes, Mountain Ranges, Peaks and Volcanoes, Seas, Islands and Archipelagos, Plains and Hills, Gulfs and Peninsulas; Galicia: Provinces, Islands
 - **United States** — States
 - **India** - States
+- **Brazil** — States
 
 ## How to Play
 
@@ -54,6 +55,7 @@ GSETTINGS_SCHEMA_DIR=data cargo run
 - Portugal: [simplemaps.com](https://simplemaps.com/svg/country/pt) (free for commercial and personal use)
 - United States: [simplemaps.com](https://simplemaps.com/svg/country/us) (free for commercial and personal use)
 - India: [simplemaps.com](https://simplemaps.com/svg/country/in#admin1) (free for commercial and personal use)
+- Brazil: [simplemaps.com](https://simplemaps.com/svg/country/br#admin1) (free for commercial and personal use)
 
 ## License
 
