@@ -518,17 +518,30 @@ static US_EXERCISES: &[MapExercise] = &[MapExercise {
     alternates: &[],
 }];
 
-static BRAZIL_EXERCISES: &[MapExercise] = &[MapExercise {
-    id: "states",
-    country_id: "brazil",
-    title_msgid: NC_("Brazil", "States"),
-    title_context: Some("Brazil"),
-    svg_resource: "/io/github/nacho/mundi/maps/brazil/states.svg",
-    regions: crate::region_names::BRAZIL_STATES,
-    group: None,
-    kind: ExerciseKind::Standard,
-    alternates: &[],
-}];
+static BRAZIL_EXERCISES: &[MapExercise] = &[
+    MapExercise {
+        id: "states",
+        country_id: "brazil",
+        title_msgid: NC_("Brazil", "States"),
+        title_context: Some("Brazil"),
+        svg_resource: "/io/github/nacho/mundi/maps/brazil/states.svg",
+        regions: crate::region_names::BRAZIL_STATES,
+        group: None,
+        kind: ExerciseKind::Standard,
+        alternates: &[],
+    },
+    MapExercise {
+        id: "state-capitals",
+        country_id: "brazil",
+        title_msgid: N_("State Capitals"),
+        title_context: None,
+        svg_resource: "/io/github/nacho/mundi/maps/brazil/state-capitals.svg",
+        regions: crate::region_names::BRAZIL_STATE_CAPITALS,
+        group: None,
+        kind: ExerciseKind::Capitals,
+        alternates: &[],
+    },
+];
 
 pub fn countries() -> &'static [Country] {
     static COUNTRIES: &[Country] = &[
@@ -706,6 +719,32 @@ mod tests {
         assert_ids_present(
             &svg,
             ex.regions.iter().map(|(svg_id, _)| svg_id.to_string()),
+        );
+    }
+
+    #[test]
+    fn brazil_state_capitals_registered() {
+        let ex = exercise("brazil", "state-capitals");
+        assert!(ex.kind == ExerciseKind::Capitals);
+        assert_eq!(
+            ex.regions.len(),
+            27,
+            "Brazil should have 27 state capitals (26 states + DF)"
+        );
+    }
+
+    #[test]
+    fn brazil_state_capitals_svg_ids_present() {
+        let ex = exercise("brazil", "state-capitals");
+        let svg = read_svg(ex.svg_resource);
+        // Each capital dot must be present by its own id.
+        assert_ids_present(&svg, ex.regions.iter().map(|(cap, _)| cap.to_string()));
+        // Each state must have a background outline (_bg_<State>).
+        assert_ids_present(
+            &svg,
+            crate::region_names::BRAZIL_STATES
+                .iter()
+                .map(|(state, _)| format!("_bg_{state}")),
         );
     }
 
