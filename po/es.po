@@ -3314,211 +3314,211 @@ msgstr "Londres"
 
 #: src/region_names.rs:1025 src/region_names.rs:1075
 msgid "Acre"
-msgstr ""
+msgstr "Acre"
 
 #: src/region_names.rs:1026 src/region_names.rs:1068
 msgid "Alagoas"
-msgstr ""
+msgstr "Alagoas"
 
 #: src/region_names.rs:1027 src/region_names.rs:1067
 msgid "Amapá"
-msgstr ""
+msgstr "Amapá"
 
 #: src/region_names.rs:1028 src/region_names.rs:1069
 msgid "Amazonas"
-msgstr ""
+msgstr "Amazonas"
 
 #: src/region_names.rs:1029 src/region_names.rs:1077
 msgid "Bahia"
-msgstr ""
+msgstr "Bahía"
 
 #: src/region_names.rs:1030 src/region_names.rs:1064
 msgid "Ceará"
-msgstr ""
+msgstr "Ceará"
 
 #: src/region_names.rs:1031 src/region_names.rs:1059
 msgid "Distrito Federal"
-msgstr ""
+msgstr "Distrito Federal"
 
 #: src/region_names.rs:1032 src/region_names.rs:1081
 msgid "Espírito Santo"
-msgstr ""
+msgstr "Espírito Santo"
 
 #: src/region_names.rs:1033 src/region_names.rs:1065
 msgid "Goiás"
-msgstr ""
+msgstr "Goiás"
 
 #: src/region_names.rs:1034 src/region_names.rs:1078
 msgid "Maranhão"
-msgstr ""
+msgstr "Maranhão"
 
 #: src/region_names.rs:1035 src/region_names.rs:1061
 msgid "Mato Grosso"
-msgstr ""
+msgstr "Mato Grosso"
 
 #: src/region_names.rs:1036 src/region_names.rs:1060
 msgid "Mato Grosso do Sul"
-msgstr ""
+msgstr "Mato Grosso del Sur"
 
 #: src/region_names.rs:1037 src/region_names.rs:1056
 msgid "Minas Gerais"
-msgstr ""
+msgstr "Minas Gerais"
 
 #: src/region_names.rs:1038 src/region_names.rs:1057
 msgid "Pará"
-msgstr ""
+msgstr "Pará"
 
 #: src/region_names.rs:1039 src/region_names.rs:1066
 msgid "Paraíba"
-msgstr ""
+msgstr "Paraíba"
 
 #: src/region_names.rs:1040 src/region_names.rs:1062
 msgid "Paraná"
-msgstr ""
+msgstr "Paraná"
 
 #: src/region_names.rs:1041 src/region_names.rs:1074
 msgid "Pernambuco"
-msgstr ""
+msgstr "Pernambuco"
 
 #: src/region_names.rs:1042 src/region_names.rs:1080
 msgid "Piauí"
-msgstr ""
+msgstr "Piauí"
 
 #: src/region_names.rs:1043 src/region_names.rs:1076
 msgid "Rio de Janeiro"
-msgstr ""
+msgstr "Río de Janeiro"
 
 #: src/region_names.rs:1044 src/region_names.rs:1070
 msgid "Rio Grande do Norte"
-msgstr ""
+msgstr "Río Grande del Norte"
 
 #: src/region_names.rs:1045 src/region_names.rs:1072
 msgid "Rio Grande do Sul"
-msgstr ""
+msgstr "Río Grande del Sur"
 
 #: src/region_names.rs:1046 src/region_names.rs:1073
 msgid "Rondônia"
-msgstr ""
+msgstr "Rondônia"
 
 #: src/region_names.rs:1047 src/region_names.rs:1058
 msgid "Roraima"
-msgstr ""
+msgstr "Roraima"
 
 #: src/region_names.rs:1048 src/region_names.rs:1063
 msgid "Santa Catarina"
-msgstr ""
+msgstr "Santa Catarina"
 
 #: src/region_names.rs:1049 src/region_names.rs:1079
 msgid "São Paulo"
-msgstr ""
+msgstr "São Paulo"
 
 #: src/region_names.rs:1050 src/region_names.rs:1055
 msgid "Sergipe"
-msgstr ""
+msgstr "Sergipe"
 
 #: src/region_names.rs:1051 src/region_names.rs:1071
 msgid "Tocantins"
-msgstr ""
+msgstr "Tocantins"
 
 #: src/region_names.rs:1055
 msgid "Aracaju"
-msgstr ""
+msgstr "Aracaju"
 
 #: src/region_names.rs:1056
 msgid "Belo Horizonte"
-msgstr ""
+msgstr "Belo Horizonte"
 
 #: src/region_names.rs:1057
 msgid "Belém"
-msgstr ""
+msgstr "Belém"
 
 #: src/region_names.rs:1058
 msgid "Boa Vista"
-msgstr ""
+msgstr "Boa Vista"
 
 #: src/region_names.rs:1059
 msgid "Brasília"
-msgstr ""
+msgstr "Brasilia"
 
 #: src/region_names.rs:1060
 msgid "Campo Grande"
-msgstr ""
+msgstr "Campo Grande"
 
 #: src/region_names.rs:1061
 msgid "Cuiabá"
-msgstr ""
+msgstr "Cuiabá"
 
 #: src/region_names.rs:1062
 msgid "Curitiba"
-msgstr ""
+msgstr "Curitiba"
 
 #: src/region_names.rs:1063
 msgid "Florianópolis"
-msgstr ""
+msgstr "Florianópolis"
 
 #: src/region_names.rs:1064
 msgid "Fortaleza"
-msgstr ""
+msgstr "Fortaleza"
 
 #: src/region_names.rs:1065
 msgid "Goiânia"
-msgstr ""
+msgstr "Goiânia"
 
 #: src/region_names.rs:1066
 msgid "João Pessoa"
-msgstr ""
+msgstr "João Pessoa"
 
 #: src/region_names.rs:1067
 msgid "Macapá"
-msgstr ""
+msgstr "Macapá"
 
 #: src/region_names.rs:1068
 msgid "Maceió"
-msgstr ""
+msgstr "Maceió"
 
 #: src/region_names.rs:1069
 msgid "Manaus"
-msgstr ""
+msgstr "Manaus"
 
 #: src/region_names.rs:1070
 msgid "Natal"
-msgstr ""
+msgstr "Natal"
 
 #: src/region_names.rs:1071
 msgid "Palmas"
-msgstr ""
+msgstr "Palmas"
 
 #: src/region_names.rs:1072
 msgid "Porto Alegre"
-msgstr ""
+msgstr "Porto Alegre"
 
 #: src/region_names.rs:1073
 msgid "Porto Velho"
-msgstr ""
+msgstr "Porto Velho"
 
 #: src/region_names.rs:1074
 msgid "Recife"
-msgstr ""
+msgstr "Recife"
 
 #: src/region_names.rs:1075
 msgid "Rio Branco"
-msgstr ""
+msgstr "Río Branco"
 
 #: src/region_names.rs:1077
 msgid "Salvador"
-msgstr ""
+msgstr "Salvador"
 
 #: src/region_names.rs:1078
 msgid "São Luís"
-msgstr ""
+msgstr "São Luís"
 
 #: src/region_names.rs:1080
 msgid "Teresina"
-msgstr ""
+msgstr "Teresina"
 
 #: src/region_names.rs:1081
 msgid "Vitória"
-msgstr ""
+msgstr "Vitória"
 
 #: src/registry.rs:61
 msgid "Autonomous Communities"
@@ -3646,7 +3646,7 @@ msgstr "Estados"
 #: src/registry.rs:525
 msgctxt "Brazil"
 msgid "States"
-msgstr ""
+msgstr "Estados"
 
 #: src/registry.rs:550
 msgid "World"
