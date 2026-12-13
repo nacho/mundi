@@ -1,9 +1,9 @@
 use crate::region_names::{N_, NC_};
 use gettextrs::{gettext, pgettext};
+use std::sync::OnceLock;
 
 #[derive(Clone)]
 pub struct Country {
-    #[allow(dead_code)]
     pub id: &'static str,
     name_msgid: &'static str,
     pub exercises: &'static [MapExercise],
@@ -543,71 +543,83 @@ static BRAZIL_EXERCISES: &[MapExercise] = &[
     },
 ];
 
+/// All countries, with World first and the rest sorted by translated name.
 pub fn countries() -> &'static [Country] {
-    static COUNTRIES: &[Country] = &[
-        Country {
-            id: "world",
-            name_msgid: N_("World"),
-            exercises: WORLD_EXERCISES,
-        },
-        Country {
-            id: "france",
-            name_msgid: N_("France"),
-            exercises: FRANCE_EXERCISES,
-        },
-        Country {
-            id: "germany",
-            name_msgid: N_("Germany"),
-            exercises: GERMANY_EXERCISES,
-        },
-        Country {
-            id: "switzerland",
-            name_msgid: N_("Switzerland"),
-            exercises: SWITZERLAND_EXERCISES,
-        },
-        Country {
-            id: "india",
-            name_msgid: N_("India"),
-            exercises: INDIA_EXERCISES,
-        },
-        Country {
-            id: "italy",
-            name_msgid: N_("Italy"),
-            exercises: ITALY_EXERCISES,
-        },
-        Country {
-            id: "japan",
-            name_msgid: N_("Japan"),
-            exercises: JAPAN_EXERCISES,
-        },
-        Country {
-            id: "poland",
-            name_msgid: N_("Poland"),
-            exercises: POLAND_EXERCISES,
-        },
-        Country {
-            id: "portugal",
-            name_msgid: N_("Portugal"),
-            exercises: PORTUGAL_EXERCISES,
-        },
-        Country {
-            id: "spain",
-            name_msgid: N_("Spain"),
-            exercises: SPAIN_EXERCISES,
-        },
-        Country {
-            id: "united_states",
-            name_msgid: N_("United States"),
-            exercises: US_EXERCISES,
-        },
-        Country {
-            id: "brazil",
-            name_msgid: N_("Brazil"),
-            exercises: BRAZIL_EXERCISES,
-        },
-    ];
-    COUNTRIES
+    static SORTED: OnceLock<Vec<Country>> = OnceLock::new();
+    SORTED.get_or_init(|| {
+        let mut countries = COUNTRIES.to_vec();
+        countries.sort_by_cached_key(|country| {
+            (
+                country.id != "world",
+                glib::CollationKey::from(country.name()),
+            )
+        });
+        countries
+    })
 }
+
+static COUNTRIES: &[Country] = &[
+    Country {
+        id: "world",
+        name_msgid: N_("World"),
+        exercises: WORLD_EXERCISES,
+    },
+    Country {
+        id: "france",
+        name_msgid: N_("France"),
+        exercises: FRANCE_EXERCISES,
+    },
+    Country {
+        id: "germany",
+        name_msgid: N_("Germany"),
+        exercises: GERMANY_EXERCISES,
+    },
+    Country {
+        id: "switzerland",
+        name_msgid: N_("Switzerland"),
+        exercises: SWITZERLAND_EXERCISES,
+    },
+    Country {
+        id: "india",
+        name_msgid: N_("India"),
+        exercises: INDIA_EXERCISES,
+    },
+    Country {
+        id: "italy",
+        name_msgid: N_("Italy"),
+        exercises: ITALY_EXERCISES,
+    },
+    Country {
+        id: "japan",
+        name_msgid: N_("Japan"),
+        exercises: JAPAN_EXERCISES,
+    },
+    Country {
+        id: "poland",
+        name_msgid: N_("Poland"),
+        exercises: POLAND_EXERCISES,
+    },
+    Country {
+        id: "portugal",
+        name_msgid: N_("Portugal"),
+        exercises: PORTUGAL_EXERCISES,
+    },
+    Country {
+        id: "spain",
+        name_msgid: N_("Spain"),
+        exercises: SPAIN_EXERCISES,
+    },
+    Country {
+        id: "united_states",
+        name_msgid: N_("United States"),
+        exercises: US_EXERCISES,
+    },
+    Country {
+        id: "brazil",
+        name_msgid: N_("Brazil"),
+        exercises: BRAZIL_EXERCISES,
+    },
+];
 
 #[cfg(test)]
 mod tests {
