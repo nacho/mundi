@@ -87,6 +87,15 @@
   </screenshots>
 
   <releases>
+    <release version="1.4.0" date="2026-12-13">
+      <description>
+        <ul>
+          <li>New country: Brazil, with exercises for the states and the state capitals</li>
+          <li>The list of countries is now sorted by name, with World first</li>
+          <li>Complete translations for the new Brazil exercises</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.3.0" date="2026-11-19">
       <description>
         <ul>
