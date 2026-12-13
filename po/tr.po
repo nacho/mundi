@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: mundi\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 13:52+0100\n"
+"POT-Creation-Date: 2026-12-13 20:33+0100\n"
 "PO-Revision-Date: 2026-09-23 13:40+0300\n"
 "Last-Translator: Ümit Solmaz <umablognot@users.noreply.github.com>\n"
 "Language-Team: Turkish Team\n"
@@ -1220,7 +1220,7 @@ msgstr "Estonya"
 msgid "Finland"
 msgstr "Finlandiya"
 
-#: src/region_names.rs:396 src/region_names.rs:987 src/registry.rs:530
+#: src/region_names.rs:396 src/region_names.rs:987 src/registry.rs:555
 msgid "France"
 msgstr "Fransa"
 
@@ -1230,7 +1230,7 @@ msgstr "Fransa"
 msgid "Georgia"
 msgstr "Gürcistan"
 
-#: src/region_names.rs:398 src/region_names.rs:989 src/registry.rs:535
+#: src/region_names.rs:398 src/region_names.rs:989 src/registry.rs:560
 msgid "Germany"
 msgstr "Almanya"
 
@@ -1250,7 +1250,7 @@ msgstr "İzlanda"
 msgid "Ireland"
 msgstr "İrlanda"
 
-#: src/region_names.rs:403 src/region_names.rs:994 src/registry.rs:550
+#: src/region_names.rs:403 src/region_names.rs:994 src/registry.rs:575
 msgid "Italy"
 msgstr "İtalya"
 
@@ -1302,11 +1302,11 @@ msgstr "Kuzey Makedonya"
 msgid "Norway"
 msgstr "Norveç"
 
-#: src/region_names.rs:416 src/region_names.rs:1007 src/registry.rs:560
+#: src/region_names.rs:416 src/region_names.rs:1007 src/registry.rs:585
 msgid "Poland"
 msgstr "Polonya"
 
-#: src/region_names.rs:417 src/region_names.rs:1008 src/registry.rs:565
+#: src/region_names.rs:417 src/region_names.rs:1008 src/registry.rs:590
 msgid "Portugal"
 msgstr "Portekiz"
 
@@ -1334,7 +1334,7 @@ msgstr "Slovakya"
 msgid "Slovenia"
 msgstr "Slovenya"
 
-#: src/region_names.rs:424 src/region_names.rs:1015 src/registry.rs:570
+#: src/region_names.rs:424 src/region_names.rs:1015 src/registry.rs:595
 msgid "Spain"
 msgstr "İspanya"
 
@@ -1342,7 +1342,7 @@ msgstr "İspanya"
 msgid "Sweden"
 msgstr "İsveç"
 
-#: src/region_names.rs:426 src/region_names.rs:1017 src/registry.rs:540
+#: src/region_names.rs:426 src/region_names.rs:1017 src/registry.rs:565
 msgid "Switzerland"
 msgstr "İsviçre"
 
@@ -1378,7 +1378,7 @@ msgstr "Belize"
 msgid "Bolivia"
 msgstr "Bolivya"
 
-#: src/region_names.rs:438
+#: src/region_names.rs:438 src/registry.rs:605
 msgid "Brazil"
 msgstr "Brezilya"
 
@@ -1462,7 +1462,7 @@ msgstr "Surinam"
 msgid "Trinidad and Tobago"
 msgstr "Trinidad ve Tobago"
 
-#: src/region_names.rs:459 src/registry.rs:575
+#: src/region_names.rs:459 src/registry.rs:600
 msgid "United States"
 msgstr "Amerika Birleşik Devletleri"
 
@@ -1778,7 +1778,7 @@ msgstr "Çin"
 msgid "East Timor"
 msgstr "Doğu Timor"
 
-#: src/region_names.rs:554 src/registry.rs:545
+#: src/region_names.rs:554 src/registry.rs:570
 msgid "India"
 msgstr "Hindistan"
 
@@ -1798,7 +1798,7 @@ msgstr "Irak"
 msgid "Israel"
 msgstr "İsrail"
 
-#: src/region_names.rs:559 src/registry.rs:555
+#: src/region_names.rs:559 src/registry.rs:580
 msgid "Japan"
 msgstr "Japonya"
 
@@ -3324,6 +3324,214 @@ msgstr "Kiev"
 msgid "London"
 msgstr "Londra"
 
+#: src/region_names.rs:1025 src/region_names.rs:1075
+msgid "Acre"
+msgstr ""
+
+#: src/region_names.rs:1026 src/region_names.rs:1068
+msgid "Alagoas"
+msgstr ""
+
+#: src/region_names.rs:1027 src/region_names.rs:1067
+msgid "Amapá"
+msgstr ""
+
+#: src/region_names.rs:1028 src/region_names.rs:1069
+msgid "Amazonas"
+msgstr ""
+
+#: src/region_names.rs:1029 src/region_names.rs:1077
+msgid "Bahia"
+msgstr ""
+
+#: src/region_names.rs:1030 src/region_names.rs:1064
+msgid "Ceará"
+msgstr ""
+
+#: src/region_names.rs:1031 src/region_names.rs:1059
+msgid "Distrito Federal"
+msgstr ""
+
+#: src/region_names.rs:1032 src/region_names.rs:1081
+msgid "Espírito Santo"
+msgstr ""
+
+#: src/region_names.rs:1033 src/region_names.rs:1065
+msgid "Goiás"
+msgstr ""
+
+#: src/region_names.rs:1034 src/region_names.rs:1078
+msgid "Maranhão"
+msgstr ""
+
+#: src/region_names.rs:1035 src/region_names.rs:1061
+msgid "Mato Grosso"
+msgstr ""
+
+#: src/region_names.rs:1036 src/region_names.rs:1060
+msgid "Mato Grosso do Sul"
+msgstr ""
+
+#: src/region_names.rs:1037 src/region_names.rs:1056
+msgid "Minas Gerais"
+msgstr ""
+
+#: src/region_names.rs:1038 src/region_names.rs:1057
+msgid "Pará"
+msgstr ""
+
+#: src/region_names.rs:1039 src/region_names.rs:1066
+msgid "Paraíba"
+msgstr ""
+
+#: src/region_names.rs:1040 src/region_names.rs:1062
+msgid "Paraná"
+msgstr ""
+
+#: src/region_names.rs:1041 src/region_names.rs:1074
+msgid "Pernambuco"
+msgstr ""
+
+#: src/region_names.rs:1042 src/region_names.rs:1080
+msgid "Piauí"
+msgstr ""
+
+#: src/region_names.rs:1043 src/region_names.rs:1076
+msgid "Rio de Janeiro"
+msgstr ""
+
+#: src/region_names.rs:1044 src/region_names.rs:1070
+msgid "Rio Grande do Norte"
+msgstr ""
+
+#: src/region_names.rs:1045 src/region_names.rs:1072
+msgid "Rio Grande do Sul"
+msgstr ""
+
+#: src/region_names.rs:1046 src/region_names.rs:1073
+msgid "Rondônia"
+msgstr ""
+
+#: src/region_names.rs:1047 src/region_names.rs:1058
+msgid "Roraima"
+msgstr ""
+
+#: src/region_names.rs:1048 src/region_names.rs:1063
+msgid "Santa Catarina"
+msgstr ""
+
+#: src/region_names.rs:1049 src/region_names.rs:1079
+msgid "São Paulo"
+msgstr ""
+
+#: src/region_names.rs:1050 src/region_names.rs:1055
+msgid "Sergipe"
+msgstr ""
+
+#: src/region_names.rs:1051 src/region_names.rs:1071
+msgid "Tocantins"
+msgstr ""
+
+#: src/region_names.rs:1055
+msgid "Aracaju"
+msgstr ""
+
+#: src/region_names.rs:1056
+msgid "Belo Horizonte"
+msgstr ""
+
+#: src/region_names.rs:1057
+msgid "Belém"
+msgstr ""
+
+#: src/region_names.rs:1058
+msgid "Boa Vista"
+msgstr ""
+
+#: src/region_names.rs:1059
+msgid "Brasília"
+msgstr ""
+
+#: src/region_names.rs:1060
+msgid "Campo Grande"
+msgstr ""
+
+#: src/region_names.rs:1061
+msgid "Cuiabá"
+msgstr ""
+
+#: src/region_names.rs:1062
+msgid "Curitiba"
+msgstr ""
+
+#: src/region_names.rs:1063
+msgid "Florianópolis"
+msgstr ""
+
+#: src/region_names.rs:1064
+msgid "Fortaleza"
+msgstr ""
+
+#: src/region_names.rs:1065
+msgid "Goiânia"
+msgstr ""
+
+#: src/region_names.rs:1066
+msgid "João Pessoa"
+msgstr ""
+
+#: src/region_names.rs:1067
+msgid "Macapá"
+msgstr ""
+
+#: src/region_names.rs:1068
+msgid "Maceió"
+msgstr ""
+
+#: src/region_names.rs:1069
+msgid "Manaus"
+msgstr ""
+
+#: src/region_names.rs:1070
+msgid "Natal"
+msgstr ""
+
+#: src/region_names.rs:1071
+msgid "Palmas"
+msgstr ""
+
+#: src/region_names.rs:1072
+msgid "Porto Alegre"
+msgstr ""
+
+#: src/region_names.rs:1073
+msgid "Porto Velho"
+msgstr ""
+
+#: src/region_names.rs:1074
+msgid "Recife"
+msgstr ""
+
+#: src/region_names.rs:1075
+msgid "Rio Branco"
+msgstr ""
+
+#: src/region_names.rs:1077
+msgid "Salvador"
+msgstr ""
+
+#: src/region_names.rs:1078
+msgid "São Luís"
+msgstr ""
+
+#: src/region_names.rs:1080
+msgid "Teresina"
+msgstr ""
+
+#: src/region_names.rs:1081
+msgid "Vitória"
+msgstr ""
+
 #: src/registry.rs:61
 msgid "Autonomous Communities"
 msgstr "Özerk Topluluklar"
@@ -3382,7 +3590,7 @@ msgctxt "Germany"
 msgid "States"
 msgstr "Eyaletler"
 
-#: src/registry.rs:230
+#: src/registry.rs:230 src/registry.rs:536
 msgid "State Capitals"
 msgstr "Eyalet Başkentleri"
 
@@ -3449,6 +3657,11 @@ msgid "States"
 msgstr "Eyaletler"
 
 #: src/registry.rs:525
+msgctxt "Brazil"
+msgid "States"
+msgstr ""
+
+#: src/registry.rs:550
 msgid "World"
 msgstr "Dünya"
 
