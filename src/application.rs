@@ -5,7 +5,6 @@ use libadwaita as adw;
 use libadwaita::prelude::*;
 use libadwaita::subclass::prelude::*;
 
-use crate::preferences_dialog::PreferencesDialog;
 use crate::window::MundiWindow;
 
 mod imp {
@@ -71,19 +70,13 @@ impl MundiApplication {
             gio::ActionEntry::builder("quit")
                 .activate(|app: &Self, _, _| app.quit())
                 .build(),
-            gio::ActionEntry::builder("preferences")
-                .activate(|app: &Self, _, _| app.show_preferences())
-                .build(),
             gio::ActionEntry::builder("about")
                 .activate(|app: &Self, _, _| app.show_about())
                 .build(),
         ]);
-    }
 
-    fn show_preferences(&self) {
-        let dialog = PreferencesDialog::new();
-        let window = self.active_window();
-        dialog.present(window.as_ref());
+        let settings = gio::Settings::new("io.github.nacho.mundi");
+        self.add_action(&settings.create_action("sound-effects"));
     }
 
     fn show_about(&self) {

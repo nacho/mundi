@@ -14,7 +14,7 @@ Mundi is a geography learning application for GNOME. Users explore interactive S
 ```
 src/                        # All Rust source
   main.rs                   # Entry point, i18n init, GResource registration
-  application.rs            # App lifecycle, global actions (quit/preferences/about)
+  application.rs            # App lifecycle, global actions (quit/sound-effects/about)
   window.rs                 # Main window, country list, AdwNavigationView root
   registry.rs               # Static country/exercise catalog — add new content here
   region_names.rs           # Translatable region name constants (N_() macro)
@@ -24,7 +24,6 @@ src/                        # All Rust source
   quiz_results_view.rs      # Score display + leaderboard UI
   leaderboard.rs            # JSON persistence for high scores (top 50)
   sound_player.rs           # GtkMediaFile wrapper (correct/wrong/music)
-  preferences_dialog.rs     # Sound effects toggle (GSettings-bound)
 resources/
   maps/{country}/*.svg      # SVG maps (18 files across 14 directories)
   ui/*.ui                   # GTK Builder XML templates (4 files)

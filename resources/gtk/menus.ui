@@ -3,8 +3,8 @@
   <menu id="main-menu">
     <section>
       <item>
-        <attribute name="label" translatable="yes">_Preferences</attribute>
-        <attribute name="action">app.preferences</attribute>
+        <attribute name="label" translatable="yes">Sound Effects</attribute>
+        <attribute name="action">app.sound-effects</attribute>
       </item>
     </section>
     <section>

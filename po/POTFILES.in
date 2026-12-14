@@ -6,4 +6,3 @@ resources/gtk/menus.ui
 resources/ui/window.ui
 resources/ui/map_exercise_view.ui
 resources/ui/quiz_results_view.ui
-resources/ui/preferences_dialog.ui

@@ -3698,10 +3698,6 @@ msgstr "Puanınız ilk 50'ye giremedi"
 msgid "{}% — {}:{:02}"
 msgstr "%{} — {}:{:02}"
 
-#: resources/gtk/menus.ui:6
-msgid "_Preferences"
-msgstr "_Tercihler"
-
 #: resources/gtk/menus.ui:12
 msgid "_About Mundi"
 msgstr "_Mundi Hakkında"
@@ -3747,6 +3743,6 @@ msgstr "Adınız"
 msgid "Save"
 msgstr "Kaydet"
 
-#: resources/ui/preferences_dialog.ui:10
+#: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "Ses Efektleri"

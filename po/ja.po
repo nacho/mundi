@@ -3697,10 +3697,6 @@ msgstr "スコアはトップ50に入れませんでした"
 msgid "{}% — {}:{:02}"
 msgstr "{}%（{}:{:02}）"
 
-#: resources/gtk/menus.ui:6
-msgid "_Preferences"
-msgstr "_設定"
-
 #: resources/gtk/menus.ui:12
 msgid "_About Mundi"
 msgstr "_Mundiについて"
@@ -3746,6 +3742,6 @@ msgstr "プレイヤー名"
 msgid "Save"
 msgstr "保存"
 
-#: resources/ui/preferences_dialog.ui:10
+#: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "効果音"

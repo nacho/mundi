@@ -3685,10 +3685,6 @@ msgstr "Twój wynik nie trafił do top 50"
 msgid "{}% — {}:{:02}"
 msgstr "{}% — {}:{:02}"
 
-#: resources/gtk/menus.ui:6
-msgid "_Preferences"
-msgstr "_Preferencje"
-
 #: resources/gtk/menus.ui:12
 msgid "_About Mundi"
 msgstr "_O Mundi"
@@ -3733,7 +3729,7 @@ msgstr "Twoje imię"
 msgid "Save"
 msgstr "Zapisz"
 
-#: resources/ui/preferences_dialog.ui:10
+#: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "Efekty dźwiękowe"
 
