@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128.00002"
+   height="127.99999"
+   viewBox="0 0 33.866671 33.866665"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="io.github.nacho.teclas.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="currentColor"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="5.6568542"
+     inkscape:cx="65.760931"
+     inkscape:cy="100.58594"
+     inkscape:window-width="3072"
+     inkscape:window-height="1588"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-32.279167,-138.64166)">
+    <rect
+       x="41.294788"
+       y="142.29063"
+       width="15.279077"
+       height="7.6395383"
+       rx="0.71620673"
+       fill="#ffffff"
+       stroke="#c0bfbc"
+       stroke-width="0.477472"
+       id="rect1" />
+    <line
+       x1="43.204674"
+       y1="144.67799"
+       x2="50.844212"
+       y2="144.67799"
+       stroke="#5e5c64"
+       stroke-width="0.477472"
+       stroke-linecap="round"
+       id="line1" />
+    <line
+       x1="43.204674"
+       y1="146.58788"
+       x2="52.754101"
+       y2="146.58788"
+       stroke="#5e5c64"
+       stroke-width="0.477472"
+       stroke-linecap="round"
+       id="line2" />
+    <line
+       x1="43.204674"
+       y1="148.49777"
+       x2="48.93433"
+       y2="148.49777"
+       stroke="#5e5c64"
+       stroke-width="0.477472"
+       stroke-linecap="round"
+       id="line3" />
+    <rect
+       x="39.384907"
+       y="148.97522"
+       width="19.098845"
+       height="2.3873556"
+       rx="1.1936778"
+       fill="#77767b"
+       id="rect3"
+       style="stroke-width:0.238735" />
+    <rect
+       x="39.384907"
+       y="151.36259"
+       width="19.098845"
+       height="0.71620673"
+       rx="0.35810336"
+       fill="#5e5c64"
+       id="rect4"
+       style="stroke-width:0.238735" />
+    <rect
+       x="35.565136"
+       y="151.36259"
+       width="27.215853"
+       height="17.0"
+       rx="1.4324135"
+       fill="#62a0ea"
+       id="rect5"
+       style="stroke-width:0.238735" />
+    <rect
+       x="37.475021"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect6"
+       style="stroke-width:0.238735" />
+    <rect
+       x="37.475021"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect7"
+       style="stroke-width:0.238735" />
+    <rect
+       x="41.294788"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect8"
+       style="stroke-width:0.238735" />
+    <rect
+       x="41.294788"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect9"
+       style="stroke-width:0.238735" />
+    <rect
+       x="45.114559"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect10"
+       style="stroke-width:0.238735" />
+    <rect
+       x="45.114559"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect11"
+       style="stroke-width:0.238735" />
+    <rect
+       x="48.93433"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect12"
+       style="stroke-width:0.238735" />
+    <rect
+       x="48.93433"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect13"
+       style="stroke-width:0.238735" />
+    <rect
+       x="52.754101"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect14"
+       style="stroke-width:0.238735" />
+    <rect
+       x="52.754101"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect15"
+       style="stroke-width:0.238735" />
+    <rect
+       x="56.573868"
+       y="154.2274"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect16"
+       style="stroke-width:0.238735" />
+    <rect
+       x="56.573868"
+       y="156.61478"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect17"
+       style="stroke-width:0.238735" />
+    <rect
+       x="38.907436"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect18"
+       style="stroke-width:0.238735" />
+    <rect
+       x="38.907436"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect19"
+       style="stroke-width:0.238735" />
+    <rect
+       x="42.727203"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect20"
+       style="stroke-width:0.238735" />
+    <rect
+       x="42.727203"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect21"
+       style="stroke-width:0.238735" />
+    <rect
+       x="46.54697"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect22"
+       style="stroke-width:0.238735" />
+    <rect
+       x="46.54697"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect23"
+       style="stroke-width:0.238735" />
+    <rect
+       x="50.366737"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect24"
+       style="stroke-width:0.238735" />
+    <rect
+       x="50.366737"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect25"
+       style="stroke-width:0.238735" />
+    <rect
+       x="54.186508"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect26"
+       style="stroke-width:0.238735" />
+    <rect
+       x="54.186508"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect27"
+       style="stroke-width:0.238735" />
+    <rect
+       x="58.006279"
+       y="157.553"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect28"
+       style="stroke-width:0.238735" />
+    <rect
+       x="58.006279"
+       y="159.94034"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect29"
+       style="stroke-width:0.238735" />
+    <rect
+       x="37.475021"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect32"
+       style="stroke-width:0.238735" />
+    <rect
+       x="37.475021"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect33"
+       style="stroke-width:0.238735" />
+    <rect
+       x="41.294788"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect34"
+       style="stroke-width:0.238735" />
+    <rect
+       x="41.294788"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect35"
+       style="stroke-width:0.238735" />
+    <rect
+       x="45.114559"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect36"
+       style="stroke-width:0.238735" />
+    <rect
+       x="45.114559"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect37"
+       style="stroke-width:0.238735" />
+    <rect
+       x="48.93433"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect38"
+       style="stroke-width:0.238735" />
+    <rect
+       x="48.93433"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect39"
+       style="stroke-width:0.238735" />
+    <rect
+       x="52.754101"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect40"
+       style="stroke-width:0.238735" />
+    <rect
+       x="52.754101"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect41"
+       style="stroke-width:0.238735" />
+    <rect
+       x="56.573868"
+       y="160.879"
+       width="2.8648269"
+       height="2.3873556"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect42"
+       style="stroke-width:0.238735" />
+    <rect
+       x="56.573868"
+       y="163.26634"
+       width="2.8648269"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect43"
+       style="stroke-width:0.238735" />
+    <rect
+       x="43.682144"
+       y="164.205"
+       width="10.504364"
+       height="1.9098846"
+       rx="0.35810336"
+       fill="#f6f5f4"
+       id="rect30"
+       style="stroke-width:0.238735" />
+    <rect
+       x="43.682144"
+       y="166.11488"
+       width="10.504364"
+       height="0.23873557"
+       fill="#deddda"
+       id="rect31"
+       style="stroke-width:0.238735" />
+  </g>
+</svg>

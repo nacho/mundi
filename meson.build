@@ -17,7 +17,7 @@ gtk4_dep = dependency(
 )
 adwaita_dep = dependency(
   'libadwaita-1',
-  version: '>= 1.5',
+  version: '>= 1.7',
 )
 
 gettext_package = meson.project_name()

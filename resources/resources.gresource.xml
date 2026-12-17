@@ -6,6 +6,7 @@
     <file preprocess="xml-stripblanks">ui/map_exercise_view.ui</file>
     <file preprocess="xml-stripblanks">ui/quiz_results_view.ui</file>
     <file>style.css</file>
+    <file>icons/scalable/apps/io.github.nacho.teclas.svg</file>
     <file>maps/spain/communities.svg</file>
     <file>maps/spain/community-capitals.svg</file>
     <file>maps/spain/provinces.svg</file>

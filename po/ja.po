@@ -3745,3 +3745,7 @@ msgstr "保存"
 #: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "効果音"
+
+#: src/application.rs
+msgid "Learn touch typing"
+msgstr "タッチタイピングを学ぶ"

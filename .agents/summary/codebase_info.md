@@ -20,7 +20,7 @@ Geography learning application for GNOME. Users explore interactive SVG maps in 
 |-------|-----------|-------------------|
 | Language | Rust | Edition 2024 |
 | UI Framework | GTK4 | ≥ 4.14 |
-| Design System | libadwaita | ≥ 1.5 |
+| Design System | libadwaita | ≥ 1.7 |
 | Build (production) | Meson | ≥ 0.59.0 |
 | Build (development) | Cargo | — |
 | Map Rendering | GskPath | (no Cairo) |

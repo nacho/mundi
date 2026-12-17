@@ -1,3 +1,4 @@
+use gettextrs::gettext;
 use gio::prelude::*;
 use gtk::prelude::*;
 use gtk::subclass::prelude::*;
@@ -89,6 +90,12 @@ impl MundiApplication {
             .website("https://github.com/nacho/mundi")
             .issue_url("https://github.com/nacho/mundi/issues")
             .build();
+        // Link to other apps by the same developer.
+        dialog.add_other_app(
+            "io.github.nacho.teclas",
+            "Teclas",
+            &gettext("Learn touch typing"),
+        );
         let window = self.active_window();
         dialog.present(window.as_ref());
     }

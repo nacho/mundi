@@ -3733,3 +3733,7 @@ msgstr "Efectos de son"
 
 #~ msgid "Score"
 #~ msgstr "Puntuación"
+
+#: src/application.rs
+msgid "Learn touch typing"
+msgstr "Aprende mecanografía"

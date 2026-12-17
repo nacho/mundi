@@ -3731,3 +3731,7 @@ msgstr "Speichern"
 #: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "Soundeffekte"
+
+#: src/application.rs
+msgid "Learn touch typing"
+msgstr "Tippen lernen"

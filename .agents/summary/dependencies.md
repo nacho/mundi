@@ -8,7 +8,7 @@
 | Crate | Version | Purpose |
 |-------|---------|---------|
 | `gtk4` (as `gtk`) | 0.11, feature `v4_14` | GTK4 Rust bindings — widgets, rendering, event handling |
-| `libadwaita` | 0.9, feature `v1_5` | Adwaita design system — `AdwNavigationView`, `AdwApplicationWindow`, `AdwPreferencesDialog`, `AdwActionRow`, etc. |
+| `libadwaita` | 0.9, feature `v1_7` | Adwaita design system — `AdwNavigationView`, `AdwApplicationWindow`, `AdwPreferencesDialog`, `AdwActionRow`, etc. |
 | `gio` | 0.22 | GIO bindings — `GSettings`, `GResource`, `GAction`, `GApplication` |
 | `glib` | 0.22, feature `log_macros` | GLib bindings — GObject type system, main loop, signals, closures |
 | `gettext-rs` | 0.7, feature `gettext-system` | gettext i18n — `setlocale`, `bindtextdomain`, `textdomain`, `gettext` |

@@ -3746,3 +3746,7 @@ msgstr "Kaydet"
 #: resources/gtk/menus.ui:6
 msgid "Sound Effects"
 msgstr "Ses Efektleri"
+
+#: src/application.rs
+msgid "Learn touch typing"
+msgstr "On parmak yazmayı öğrenin"

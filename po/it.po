@@ -3734,3 +3734,7 @@ msgstr "Effetti sonori"
 
 #~ msgid "Score"
 #~ msgstr "Punteggio"
+
+#: src/application.rs
+msgid "Learn touch typing"
+msgstr "Impara a digitare"
